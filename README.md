@@ -31,7 +31,8 @@ building systems that don't just see the world, but *reason* through it to compl
 Outside the lab, I apply ML to **quantitative finance** (Kalshi prediction markets, weather derivatives)<br/>
 and push the limits in **competitive hackathons**.
 
-> 🏢 **prev @** [SoloTech](https://www.getsolo.tech/) — built Speech-to-ROS2 pipelines bridging natural language to real-time robot control.
+> **prev @** [OpenDroids](https://droid.org/) — built the Issac Sim Enviorments to enable research teams to run ML models for research.
+> **prev @** [SoloTech](https://www.getsolo.tech/) — built Speech-to-ROS2 pipelines bridging natural language to real-time robot control.
 
 <br clear="both"/>
 
